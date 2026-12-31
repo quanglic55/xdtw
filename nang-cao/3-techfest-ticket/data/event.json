@@ -1,0 +1,17 @@
+{
+  "name": "Techfest Sinh viên 2027",
+  "start": "2027-01-12T08:00:00",
+  "days": ["2027-01-12", "2027-01-13"],
+  "place": "Hội trường A · Trường Cao đẳng Lý Thái Tổ",
+  "speakers": [
+    { "mark": "AN", "color": "#7C3AED", "name": "Diễn giả A", "topic": "AI trong thiết kế web" },
+    { "mark": "BM", "color": "#DB2777", "name": "Diễn giả B", "topic": "Khởi nghiệp sinh viên" },
+    { "mark": "CH", "color": "#0EA5E9", "name": "Diễn giả C", "topic": "Web hiệu năng cao" },
+    { "mark": "DT", "color": "#F59E0B", "name": "Diễn giả D", "topic": "Sản phẩm số" }
+  ],
+  "tiers": [
+    { "id": "vip", "name": "VIP", "price": 250000, "rows": ["A", "B"], "desc": "Hàng A–B, gặp diễn giả sau sự kiện" },
+    { "id": "std", "name": "Tiêu chuẩn", "price": 120000, "rows": ["C", "D", "E"], "desc": "Hàng C–E, kèm tài liệu" },
+    { "id": "sv", "name": "Sinh viên", "price": 50000, "rows": ["F", "G"], "desc": "Hàng F–G, cần mã sinh viên" }
+  ]
+}

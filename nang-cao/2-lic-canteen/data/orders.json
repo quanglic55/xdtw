@@ -1,0 +1,14 @@
+[
+  { "id": "LC0998", "createdAt": "2026-12-27T11:05:00", "status": 3, "place": "Nhận tại quầy", "slot": "11:30",
+    "items": [{ "id": 5, "name": "Bánh mì pate", "price": 20000, "qty": 1 }, { "id": 7, "name": "Trà sữa trân châu", "price": 25000, "qty": 1 }],
+    "subtotal": 45000, "discount": 0, "total": 45000 },
+  { "id": "LC0975", "createdAt": "2026-12-20T11:20:00", "status": 3, "place": "Phòng 302 · Nhà A", "slot": "12:00",
+    "items": [{ "id": 2, "name": "Bún bò Huế", "price": 40000, "qty": 2 }],
+    "subtotal": 80000, "discount": 8000, "total": 72000 },
+  { "id": "LC0951", "createdAt": "2026-12-12T10:50:00", "status": -1, "place": "Nhận tại quầy", "slot": "11:00",
+    "items": [{ "id": 10, "name": "Combo trưa tiết kiệm", "price": 55000, "qty": 1 }],
+    "subtotal": 55000, "discount": 0, "total": 55000 },
+  { "id": "LC0902", "createdAt": "2026-11-25T11:10:00", "status": 3, "place": "Phòng 105 · Nhà B", "slot": "11:30",
+    "items": [{ "id": 2, "name": "Bún bò Huế", "price": 40000, "qty": 1 }, { "id": 9, "name": "Trà chanh", "price": 12000, "qty": 1 }],
+    "subtotal": 52000, "discount": 5200, "total": 46800 }
+]

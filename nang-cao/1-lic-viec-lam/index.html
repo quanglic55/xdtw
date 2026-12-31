@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trang chủ – LIC Việc làm</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <script type="module" src="components/site-header.js"></script>
+  <script type="module" src="components/site-footer.js"></script>
+</head>
+<body>
+  <site-header active="index.html"></site-header>
+  <main>
+    <section class="hero">
+      <div class="wrap" style="grid-template-columns:1fr;text-align:center;padding-bottom:70px">
+        <div>
+          <span class="pill"><span id="job-count">…</span> việc làm (dữ liệu mẫu)</span>
+          <h1>Việc làm đầu tiên<br>cho sinh viên LIC</h1>
+          <p>Thực tập, bán thời gian và việc làm sau tốt nghiệp tại Bắc Ninh và lân cận.</p>
+        </div>
+        <form id="search" class="box search-box" role="search">
+          <div class="f"><label class="sr" for="q">Từ khóa</label>
+            <input id="q" name="q" placeholder="Front-end, thiết kế web…"></div>
+          <div class="f"><label class="sr" for="noi">Địa điểm</label>
+            <select id="noi" name="noi"><option value="">Mọi địa điểm</option></select></div>
+          <button class="btn acc" style="padding:12px 26px">Tìm việc</button>
+        </form>
+        <div class="chips" id="hot-tags" style="justify-content:center;margin-top:16px"></div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap">
+        <div class="row"><h2>Việc làm mới</h2><a class="btn o" href="viec-lam.html">Xem tất cả</a></div>
+        <div id="latest"></div>
+      </div>
+    </section>
+
+    <section class="sec" id="nha-tuyen-dung">
+      <div class="wrap">
+        <h2>Nhà tuyển dụng nổi bật</h2>
+        <div class="g4" id="companies" style="margin-top:14px"></div>
+      </div>
+    </section>
+  </main>
+  <site-footer></site-footer>
+  <script type="module" src="js/pages/index.js"></script>
+</body>
+</html>

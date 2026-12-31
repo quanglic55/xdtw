@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tìm việc làm – LIC Việc làm</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <script type="module" src="components/site-header.js"></script>
+  <script type="module" src="components/site-footer.js"></script>
+</head>
+<body>
+  <site-header active="viec-lam.html"></site-header>
+  <main>
+    <section class="pg-hd"><div class="wrap">
+      <p class="crumb"><a href="index.html">Trang chủ</a> / <b>Việc làm</b></p>
+      <h1>Tìm việc làm</h1>
+      <p>Bộ lọc được lưu trên URL: gửi đường dẫn cho bạn bè là thấy đúng kết quả này.</p>
+    </div></section>
+
+    <section class="sec" style="padding-top:28px">
+      <div class="wrap side">
+        <form class="box" id="filters">
+          <div class="f" style="margin-bottom:14px"><label for="q">Từ khóa</label><input id="q" name="q" placeholder="Tên việc, kỹ năng…"></div>
+          <div class="f" style="margin-bottom:14px"><label for="noi">Địa điểm</label><select id="noi" name="noi"><option value="">Tất cả</option></select></div>
+          <fieldset style="border:0;margin-bottom:14px"><legend><h4>Loại hình</h4></legend><div id="types"></div></fieldset>
+          <h4><label for="luong">Lương từ <span id="luong-text">0</span> triệu</label></h4>
+          <input class="range" type="range" id="luong" name="luong" min="0" max="12" step="1" value="0">
+          <h4 style="margin-top:14px">Kinh nghiệm</h4>
+          <div class="chips" id="exp"></div>
+        </form>
+
+        <div>
+          <div class="row" style="align-items:center;gap:12px;flex-wrap:wrap">
+            <div class="chips" id="active-chips"></div>
+            <div style="display:flex;gap:10px;align-items:center;font-size:14px;color:var(--mut)">
+              <b id="count" style="color:var(--ink)"></b>
+              <label class="sr" for="sort">Sắp xếp</label>
+              <select id="sort" style="padding:6px 10px;border-radius:8px;border:1px solid var(--line2)">
+                <option value="new">Mới nhất</option><option value="salary">Lương cao nhất</option>
+              </select>
+            </div>
+          </div>
+          <div id="list" aria-live="polite"></div>
+          <nav class="pgn" id="pages" aria-label="Phân trang"></nav>
+        </div>
+      </div>
+    </section>
+  </main>
+  <site-footer></site-footer>
+  <script type="module" src="js/pages/viec-lam.js"></script>
+</body>
+</html>

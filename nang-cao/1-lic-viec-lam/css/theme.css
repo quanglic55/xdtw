@@ -1,0 +1,14 @@
+/* Màu và chi tiết riêng của LIC Việc làm. Đổi màu toàn site: sửa biến trong :root */
+:root{--pri:#0E7490;--pri-t:#0E7490;--acc:#F43F5E;--acc-ink:#fff;--acc-t:#BE123C;--bg:#F5F8FA;--ink:#0F172A;--mut:#5B6578;--card:#fff;--line:#E2E8F0;--line2:#CBD5E1;--soft:#E8F4F7;--ring:#CDEBF2;--hd-bg:#fff;--hd-ink:#0F172A;--ft-bg:#0B2530;--ft-ink:#A9C2CB;--hero:linear-gradient(120deg,#083344,#0E7490 60%,#22A6C3);--r:14px;--br:10px;--lr:12px;--fh:Inter}
+site-header,site-footer{display:block}
+site-header{position:sticky;top:0;z-index:10}
+.hd{position:static}
+.hero .chips a{color:var(--ink);background:rgba(255,255,255,.92);border-color:transparent}
+.search-box{display:grid;grid-template-columns:1.4fr 1fr auto;gap:10px;max-width:860px;margin:6px auto 0;text-align:left;color:var(--ink)}
+.job h3 a:hover{color:var(--pri-t)}
+.sav{font-size:22px;line-height:1;padding:4px}
+.drop.over{border-color:var(--pri);background:var(--ring)}
+.drop label{color:var(--pri-t);font-weight:700;cursor:pointer;text-decoration:underline}
+.ft .nl{gap:0}.ft .nl input{flex:1;background:rgba(255,255,255,.1);border:0;padding:9px 12px;border-radius:8px 0 0 8px;font-size:13px;color:#fff}
+.ft .nl button{background:var(--acc);color:var(--acc-ink);padding:9px 14px;border-radius:0 8px 8px 0;font-size:13px;font-weight:700}
+.range{width:100%;accent-color:var(--pri)}

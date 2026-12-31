@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vé của tôi – Techfest Ticket</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <script type="module" src="components/site-header.js"></script>
+  <script type="module" src="components/site-footer.js"></script>
+</head>
+<body>
+  <site-header active="ve-cua-toi.html"></site-header>
+  <!-- Thư viện tạo mã QR (qua CDN). Không tải được thì trang vẫn hiện mã vé bằng chữ. -->
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+  <main>
+    <section class="pg-hd"><div class="wrap">
+      <p class="crumb"><a href="index.html">Sự kiện</a> / <b>Vé của tôi</b></p>
+      <h1>Vé của tôi</h1><p>Mã QR minh họa, không dùng để vào cửa thật.</p>
+    </div></section>
+    <section class="sec" style="padding-top:28px">
+      <div class="wrap">
+        <div class="tabs" role="tablist" id="tabs">
+          <button data-tab="upcoming" class="on">Sắp diễn ra</button><button data-tab="past">Đã tham dự</button>
+        </div>
+        <div class="g2" id="tickets"></div>
+        <div class="no-print" id="actions" style="display:flex;gap:10px;margin-top:20px">
+          <button class="btn" id="print">Tải vé PDF</button>
+          <a class="btn o" href="lich-trinh.html">Xem lịch trình</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <site-footer></site-footer>
+  <script type="module" src="js/pages/ve-cua-toi.js"></script>
+</body>
+</html>

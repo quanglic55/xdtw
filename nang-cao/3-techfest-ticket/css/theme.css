@@ -1,0 +1,29 @@
+/* Màu và chi tiết riêng của Techfest Ticket */
+:root{--pri:#DB2777;--pri-t:#BE185D;--acc:#FDE047;--acc-ink:#1E1B4B;--acc-t:#BE185D;--bg:#F8F7FC;--ink:#1E1B4B;--mut:#5F5A7A;--card:#fff;--line:#E6E3F1;--line2:#D2CDE6;--soft:#F3F0FB;--ring:#FBCFE8;--hd-bg:#1E1B4B;--hd-ink:#fff;--ft-bg:#141233;--ft-ink:#B9B4D9;--hero:linear-gradient(120deg,#1E1B4B,#5B21B6 55%,#DB2777);--r:16px;--br:12px;--lr:12px;--fh:Inter}
+site-header,site-footer{display:block}
+site-header{position:sticky;top:0;z-index:10}
+.hd{position:static}
+.hd .nav a.on{color:#FDE047;border-bottom-color:#FDE047}
+.cd b{font-variant-numeric:tabular-nums}
+.session{display:grid;grid-template-columns:80px 1fr auto;gap:16px;align-items:center;margin-bottom:10px;border-left-width:5px}
+.star-btn{font-size:24px;color:#C5C0DA;line-height:1}.star-btn[aria-pressed=true]{color:var(--pri)}
+.warn{background:#FEF3C7;color:#92400E;border-radius:10px;padding:10px 12px;font-size:13px;font-weight:600;margin-bottom:10px}
+/* Sơ đồ ghế: mỗi ghế là một button */
+.seats button.st{padding:0;cursor:pointer}
+.seats button.st:hover:not(:disabled){border-color:var(--pri)}
+.seats button.st:disabled{cursor:not-allowed}
+.seats button.st:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.big-time{font-size:44px;font-weight:800;color:#FDE047;font-variant-numeric:tabular-nums}
+.qr{background:#fff;padding:8px;border-radius:8px;line-height:0}
+.qr svg,.qr img{width:126px;height:126px}
+.ft .nl input{flex:1;background:rgba(255,255,255,.1);border:0;padding:9px 12px;border-radius:8px 0 0 8px;font-size:13px;color:#fff}
+.ft .nl button{background:var(--acc);color:var(--acc-ink);padding:9px 14px;border-radius:0 8px 8px 0;font-size:13px;font-weight:700}
+/* Khi in vé: chỉ in phần vé */
+@media print{
+  site-header,site-footer,.no-print,.tabs,.pg-hd{display:none!important}
+  body{background:#fff}.ticket{break-inside:avoid;margin-bottom:16px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .g2{grid-template-columns:1fr}
+}
+/* Ghế VIP đã bán / đang chọn: màu trạng thái phải thắng màu hạng vé */
+.seats .st.so{background:#CBD5E1;border-color:#CBD5E1}
+.seats .st.se{background:var(--pri);border-color:var(--pri)}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Báo cáo – TaskBoard</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <script type="module" src="components/app-topbar.js"></script>
+  <script type="module" src="components/app-sidebar.js"></script>
+  <script type="module" src="components/app-footer.js"></script>
+</head>
+<body>
+  <app-topbar></app-topbar>
+  <div class="app">
+    <app-sidebar active="bao-cao.html"></app-sidebar>
+    <div>
+      <main class="content">
+        <h1 id="title">Báo cáo</h1>
+        <p class="sub">Số liệu tính từ danh sách công việc, biểu đồ vẽ bằng SVG</p>
+        <div class="kpi" id="kpi"></div>
+        <div style="display:grid;grid-template-columns:1.6fr 1fr;gap:16px;margin-top:16px">
+          <div class="box">
+            <div class="row" style="margin-bottom:4px"><h3>Burndown</h3>
+              <span class="legend" style="font-size:13px;color:var(--mut)"><b style="background:#2563EB"></b>Thực tế &nbsp;
+                <b style="background:repeating-linear-gradient(90deg,#94A3B8 0 4px,transparent 4px 7px)"></b>Lý tưởng</span></div>
+            <div id="chart"></div>
+          </div>
+          <div class="box"><h3>Theo thành viên</h3><div id="people"></div></div>
+        </div>
+      </main>
+      <app-footer></app-footer>
+    </div>
+  </div>
+  <script type="module" src="js/pages/bao-cao.js"></script>
+</body>
+</html>

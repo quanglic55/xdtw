@@ -1,0 +1,38 @@
+/* Màu và bố cục ứng dụng của LIC Admin */
+:root{--pri:#4338CA;--pri-t:#4338CA;--acc:#10B981;--acc-ink:#fff;--acc-t:#047857;--bg:#F5F6FB;--ink:#111827;--mut:#6B7280;--card:#fff;--line:#E5E7EB;--line2:#D1D5DB;--soft:#EEF0FA;--ring:#E0E7FF;--hd-bg:#fff;--hd-ink:#111827;--sb-bg:#1E1B4B;--sb-ink:#E0E7FF;--r:14px;--br:10px;--lr:10px;--fh:Inter}
+/* Chế độ tối: chỉ cần đổi biến, mọi thành phần tự đổi theo */
+:root.dark{--bg:#0B1120;--card:#111A2E;--ink:#E5E7EB;--mut:#94A3B8;--line:#1F2A44;--line2:#334155;--soft:#16213A;--ring:#1E3A8A;--hd-bg:#0F172A;--hd-ink:#E5E7EB;--pri-t:#A5B4FC}
+app-topbar,app-sidebar,app-footer{display:block}
+app-topbar{position:sticky;top:0;z-index:10}
+.app-top input{flex:1;max-width:440px;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:9px 14px;font-size:14px;color:var(--ink)}
+.app-top input:focus{outline:none;border-color:var(--pri);box-shadow:0 0 0 4px var(--ring)}
+.app{min-height:calc(100vh - 62px)}
+.app>div{display:flex;flex-direction:column;min-width:0}.app main{flex:1}
+.sb{height:100%}
+:root.compact .app{grid-template-columns:76px 1fr}
+:root.compact .sb a span,:root.compact .sb h5,:root.compact .sb .sb-card{display:none}
+:root.compact .sb a{justify-content:center}
+.th-sort{cursor:pointer;user-select:none}.th-sort:hover{color:var(--ink)}
+.toolbar{padding:12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:14px 0}
+.toolbar input,.toolbar select{border:1.5px solid var(--line2);border-radius:10px;padding:9px 12px;background:var(--card);color:var(--ink)}
+.row-check{width:18px;height:18px;accent-color:var(--pri)}
+tr.sel{background:var(--soft)}
+.switch{appearance:none;width:46px;height:26px;border-radius:999px;background:var(--line2);position:relative;cursor:pointer;transition:background .2s;flex-shrink:0}
+.switch::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.3);transition:left .2s}
+.switch:checked{background:var(--pri)}.switch:checked::after{left:23px}
+.switch:focus-visible{outline:3px solid var(--ring);outline-offset:2px}
+.swatch{width:28px;height:28px;border-radius:50%;border:3px solid var(--card)}
+.swatch[aria-pressed=true]{box-shadow:0 0 0 2px var(--ink)}
+.card-actions button{font-size:13px;font-weight:700;color:var(--mut);padding:4px 8px;border-radius:8px}
+.card-actions button:hover{background:var(--soft);color:var(--ink)}
+.legend b{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+/* Màn hình hẹp: thanh bên chỉ còn biểu tượng, các khối xếp thành 1 cột */
+@media (max-width:900px){
+  .app{grid-template-columns:76px 1fr}
+  .sb a span,.sb h5,.sb .sb-card{display:none}.sb a{justify-content:center}
+  .app-top{gap:10px;padding:0 12px}.app-top .logo{font-size:0;gap:0}.app-top .logo i{font-size:15px}
+  .app-top form{min-width:0}.app-top input{min-width:0;width:100%}
+  .tb-r .avs,.tb-r>.av{display:none}.tb-r #quick{padding:8px 10px}
+  .content [style*="grid-template-columns"]{grid-template-columns:1fr!important}
+  .kb{grid-template-columns:1fr 1fr}
+}

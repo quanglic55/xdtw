@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lịch – TaskBoard</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <script type="module" src="components/app-topbar.js"></script>
+  <script type="module" src="components/app-sidebar.js"></script>
+  <script type="module" src="components/app-footer.js"></script>
+</head>
+<body>
+  <app-topbar></app-topbar>
+  <div class="app">
+    <app-sidebar active="lich.html"></app-sidebar>
+    <div>
+      <main class="content">
+        <div class="row" style="align-items:center;flex-wrap:wrap;gap:10px">
+          <div><h1 id="month-title">Lịch</h1><p class="sub" style="margin:0">Lưới 7 cột tạo bằng JavaScript (Date)</p></div>
+          <div style="display:flex;gap:8px">
+            <button class="btn o" id="prev" style="padding:8px 14px" aria-label="Tháng trước">‹</button>
+            <button class="btn o" id="today" style="padding:8px 14px">Hôm nay</button>
+            <button class="btn o" id="next" style="padding:8px 14px" aria-label="Tháng sau">›</button>
+          </div>
+        </div>
+        <div class="cal" id="cal" style="margin-top:16px"></div>
+      </main>
+      <app-footer></app-footer>
+    </div>
+  </div>
+  <script type="module" src="js/pages/lich.js"></script>
+</body>
+</html>

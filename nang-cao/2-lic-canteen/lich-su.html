@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lịch sử đặt món – LIC Canteen</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <script type="module" src="components/site-header.js"></script>
+  <script type="module" src="components/site-footer.js"></script>
+</head>
+<body>
+  <site-header active="lich-su.html"></site-header>
+  <main>
+    <section class="pg-hd"><div class="wrap">
+      <p class="crumb"><a href="index.html">Thực đơn</a> / <b>Lịch sử</b></p>
+      <h1>Lịch sử đặt món</h1><p>Thống kê tính từ mảng đơn hàng bằng reduce.</p>
+    </div></section>
+    <section class="sec" style="padding-top:28px">
+      <div class="wrap">
+        <div class="kpi" id="stats"></div>
+        <div class="row" style="margin-top:24px;align-items:center;gap:12px;flex-wrap:wrap">
+          <div class="chips" id="months"></div>
+          <div class="f"><label class="sr" for="find">Tìm theo tên món</label><input id="find" placeholder="Tìm món…" style="min-height:38px;padding:8px 14px"></div>
+        </div>
+        <div id="table" class="table-wrap"></div>
+      </div>
+    </section>
+  </main>
+  <site-footer></site-footer>
+  <script type="module" src="js/pages/lich-su.js"></script>
+</body>
+</html>

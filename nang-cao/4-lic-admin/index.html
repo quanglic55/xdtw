@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bảng điều khiển – LIC Admin</title>
+  <link rel="icon" href="data:,">
+  <script src="js/theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <script type="module" src="components/app-topbar.js"></script>
+  <script type="module" src="components/app-sidebar.js"></script>
+  <script type="module" src="components/app-footer.js"></script>
+</head>
+<body>
+  <app-topbar></app-topbar>
+  <div class="app">
+    <app-sidebar active="index.html"></app-sidebar>
+    <div>
+      <main class="content">
+        <h1>Bảng điều khiển</h1>
+        <p class="sub">Số liệu mẫu, đọc từ data/*.json bằng fetch</p>
+        <div class="kpi" id="kpi"></div>
+        <div style="display:grid;grid-template-columns:1.7fr 1fr;gap:16px;margin-top:16px">
+          <div class="box">
+            <div class="row" style="margin-bottom:6px"><h3>Sinh viên nhập học theo tháng</h3></div>
+            <div id="bar"></div>
+          </div>
+          <div class="box">
+            <h3>Tỉ lệ theo ngành</h3>
+            <div id="donut"></div>
+          </div>
+        </div>
+        <div class="box" style="margin-top:16px;padding:0;overflow:hidden">
+          <h3 style="padding:16px 18px 0">Hoạt động gần đây</h3>
+          <div id="activity" style="margin-top:10px"></div>
+        </div>
+      </main>
+      <app-footer></app-footer>
+    </div>
+  </div>
+  <script type="module" src="js/pages/index.js"></script>
+</body>
+</html>

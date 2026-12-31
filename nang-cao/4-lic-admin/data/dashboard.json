@@ -1,0 +1,76 @@
+{
+ "enroll": [
+  120,
+  180,
+  150,
+  210,
+  260,
+  240,
+  300,
+  280,
+  320,
+  350,
+  330,
+  380
+ ],
+ "majors": [
+  {
+   "name": "Thiết kế web",
+   "pct": 38,
+   "color": "#4338CA"
+  },
+  {
+   "name": "Lập trình",
+   "pct": 26,
+   "color": "#10B981"
+  },
+  {
+   "name": "Mạng",
+   "pct": 20,
+   "color": "#F59E0B"
+  },
+  {
+   "name": "Đồ họa",
+   "pct": 16,
+   "color": "#EC4899"
+  }
+ ],
+ "compare": {
+  "students": {
+   "text": "▲ 8% so với kỳ trước",
+   "good": true
+  },
+  "classes": {
+   "text": "▲ 2 lớp so với kỳ trước",
+   "good": true
+  },
+  "attendance": {
+   "text": "▼ 1,2% so với tháng trước",
+   "good": false
+  },
+  "warnings": {
+   "text": "▲ 3 sinh viên so với tháng trước",
+   "good": false
+  }
+ },
+ "activities": [
+  {
+   "time": "09:12",
+   "who": "Giáo vụ A",
+   "what": "Nhập điểm lớp CNTT K27A",
+   "status": "Hoàn tất"
+  },
+  {
+   "time": "08:40",
+   "who": "Giáo vụ B",
+   "what": "Thêm 3 sinh viên vào lớp TKW K28",
+   "status": "Hoàn tất"
+  },
+  {
+   "time": "08:05",
+   "who": "Hệ thống",
+   "what": "Cảnh báo vắng quá 20%",
+   "status": "Cần xử lý"
+  }
+ ]
+}

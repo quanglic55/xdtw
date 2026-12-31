@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hồ sơ sinh viên – LIC Admin</title>
+  <link rel="icon" href="data:,">
+  <script src="js/theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <script type="module" src="components/app-topbar.js"></script>
+  <script type="module" src="components/app-sidebar.js"></script>
+  <script type="module" src="components/app-footer.js"></script>
+</head>
+<body>
+  <app-topbar></app-topbar>
+  <div class="app">
+    <app-sidebar active="ho-so.html"></app-sidebar>
+    <div>
+      <main class="content">
+        <div id="profile"><p>Đang tải…</p></div>
+      </main>
+      <app-footer></app-footer>
+    </div>
+  </div>
+  <script type="module" src="js/pages/ho-so.js"></script>
+</body>
+</html>

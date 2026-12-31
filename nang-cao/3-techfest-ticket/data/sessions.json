@@ -1,0 +1,12 @@
+[
+  { "id": 1, "day": 1, "time": "08:30", "minutes": 30, "title": "Khai mạc", "track": "Chung", "room": "Hội trường A" },
+  { "id": 2, "day": 1, "time": "09:15", "minutes": 45, "title": "AI viết giao diện: nhanh nhưng đúng", "track": "Web", "room": "Hội trường A" },
+  { "id": 3, "day": 1, "time": "09:30", "minutes": 45, "title": "Gọi vốn cho dự án sinh viên", "track": "Khởi nghiệp", "room": "Phòng 201" },
+  { "id": 4, "day": 1, "time": "10:30", "minutes": 45, "title": "Từ đồ án đến sản phẩm thật", "track": "Khởi nghiệp", "room": "Hội trường A" },
+  { "id": 5, "day": 1, "time": "13:30", "minutes": 90, "title": "Workshop: Web Component", "track": "Web", "room": "Phòng máy 3" },
+  { "id": 6, "day": 1, "time": "15:00", "minutes": 60, "title": "Pitching sản phẩm sinh viên", "track": "Khởi nghiệp", "room": "Hội trường A" },
+  { "id": 7, "day": 2, "time": "08:30", "minutes": 45, "title": "Thiết kế giao diện dễ tiếp cận", "track": "Web", "room": "Hội trường A" },
+  { "id": 8, "day": 2, "time": "09:30", "minutes": 60, "title": "Workshop: Dữ liệu JSON và fetch", "track": "Web", "room": "Phòng máy 3" },
+  { "id": 9, "day": 2, "time": "10:45", "minutes": 45, "title": "Câu chuyện của cựu sinh viên", "track": "Khởi nghiệp", "room": "Hội trường A" },
+  { "id": 10, "day": 2, "time": "14:00", "minutes": 60, "title": "Trao giải và bế mạc", "track": "Chung", "room": "Hội trường A" }
+]

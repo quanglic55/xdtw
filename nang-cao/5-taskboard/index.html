@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bảng công việc – TaskBoard</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <script type="module" src="components/app-topbar.js"></script>
+  <script type="module" src="components/app-sidebar.js"></script>
+  <script type="module" src="components/app-footer.js"></script>
+</head>
+<body>
+  <app-topbar></app-topbar>
+  <div class="app">
+    <app-sidebar active="index.html"></app-sidebar>
+    <div>
+      <main class="content">
+        <div class="row" style="align-items:center;flex-wrap:wrap;gap:10px">
+          <div><h1>Website tuyển sinh LIC</h1>
+            <p class="sub" style="margin:0">Kéo thả thẻ giữa các cột · trạng thái lưu localStorage</p></div>
+          <div class="chips" id="filter"><button type="button" data-f="all" class="on">Tất cả</button><button type="button" data-f="mine">Của tôi</button></div>
+        </div>
+        <p id="search-note" style="margin-top:10px;font-size:14px"></p>
+        <div class="kb" id="board" style="margin-top:16px"></div>
+      </main>
+      <app-footer></app-footer>
+    </div>
+  </div>
+  <script type="module" src="js/pages/index.js"></script>
+</body>
+</html>

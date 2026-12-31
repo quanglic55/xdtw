@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chọn ghế – Techfest Ticket</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <script type="module" src="components/site-header.js"></script>
+  <script type="module" src="components/site-footer.js"></script>
+</head>
+<body>
+  <site-header active="chon-ghe.html"></site-header>
+  <main>
+    <section class="pg-hd"><div class="wrap">
+      <p class="crumb"><a href="index.html">Sự kiện</a> / <b>Chọn ghế</b></p>
+      <h1>Chọn ghế · Hội trường A</h1><p>Ghế được vẽ từ mảng 2 chiều. Chọn tối đa 4 ghế.</p>
+    </div></section>
+    <section class="sec" style="padding-top:28px">
+      <div class="wrap side r">
+        <div class="box" style="overflow-x:auto">
+          <div class="stage">SÂN KHẤU</div>
+          <div class="seats" id="seats" role="group" aria-label="Sơ đồ ghế"></div>
+          <div class="lg">
+            <span><i class="st"></i>Trống</span><span><i class="st vi"></i>VIP</span>
+            <span><i class="st se"></i>Đang chọn</span><span><i class="st so"></i>Đã bán</span>
+          </div>
+        </div>
+        <div class="box">
+          <h3>Ghế đã chọn</h3>
+          <div id="picked" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px"></div>
+          <div class="sum" id="sum"></div>
+          <p id="msg" role="alert" style="color:#C9373C;font-size:13px;font-weight:700;min-height:20px"></p>
+          <button class="btn" id="hold" style="display:block;width:100%">Giữ ghế 10 phút</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <site-footer></site-footer>
+  <script type="module" src="js/pages/chon-ghe.js"></script>
+</body>
+</html>

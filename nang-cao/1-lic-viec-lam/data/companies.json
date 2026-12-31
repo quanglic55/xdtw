@@ -1,0 +1,6 @@
+[
+  { "id": "ts", "name": "TechSoft Bắc Ninh", "mark": "TS", "color": "#0E7490" },
+  { "id": "vn", "name": "Vina Digital", "mark": "VN", "color": "#7C3AED" },
+  { "id": "kb", "name": "Kinh Bắc Media", "mark": "KB", "color": "#EA580C" },
+  { "id": "sm", "name": "SmartFactory", "mark": "SM", "color": "#16A34A" }
+]

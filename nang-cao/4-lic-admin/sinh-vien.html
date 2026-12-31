@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sinh viên – LIC Admin</title>
+  <link rel="icon" href="data:,">
+  <script src="js/theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <script type="module" src="components/app-topbar.js"></script>
+  <script type="module" src="components/app-sidebar.js"></script>
+  <script type="module" src="components/app-footer.js"></script>
+</head>
+<body>
+  <app-topbar></app-topbar>
+  <div class="app">
+    <app-sidebar active="sinh-vien.html"></app-sidebar>
+    <div>
+      <main class="content">
+        <div class="row" style="align-items:center">
+          <div><h1>Sinh viên</h1><p class="sub" style="margin:0">Dữ liệu mẫu · tên là giả định</p></div>
+          <button class="btn" id="csv">Xuất CSV</button>
+        </div>
+        <div class="box toolbar">
+          <label class="sr" for="q">Tìm theo tên</label>
+          <input id="q" placeholder="Tìm theo tên hoặc mã…" style="flex:1;min-width:200px">
+          <label class="sr" for="cls">Lớp</label><select id="cls"><option value="">Lớp: Tất cả</option></select>
+          <label class="sr" for="status">Trạng thái</label><select id="status"><option value="">Trạng thái: Tất cả</option></select>
+          <span class="bd b" id="n-filters" hidden></span>
+        </div>
+        <div class="box" style="padding:0;overflow:auto">
+          <table>
+            <thead><tr>
+              <th><input type="checkbox" class="row-check" id="all" aria-label="Chọn tất cả dòng trên trang"></th>
+              <th class="th-sort" data-sort="name" tabindex="0">Họ tên <span></span></th>
+              <th>Mã SV</th><th>Lớp</th>
+              <th class="th-sort" data-sort="gpa" tabindex="0">GPA <span></span></th>
+              <th>Trạng thái</th>
+            </tr></thead>
+            <tbody id="rows"></tbody>
+          </table>
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:12px 16px;font-size:14px;color:var(--mut);flex-wrap:wrap;gap:10px">
+            <span id="info" aria-live="polite"></span>
+            <nav class="pgn" id="pages" style="margin:0" aria-label="Phân trang"></nav>
+          </div>
+        </div>
+      </main>
+      <app-footer></app-footer>
+    </div>
+  </div>
+  <script type="module" src="js/pages/sinh-vien.js"></script>
+</body>
+</html>

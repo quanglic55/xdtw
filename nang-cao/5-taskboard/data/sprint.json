@@ -1,0 +1,9 @@
+{
+  "name": "Sprint 12",
+  "project": "Website tuyển sinh LIC",
+  "start": "2026-12-21",
+  "end": "2027-01-03",
+  "_note": "remaining: số điểm công việc còn lại cuối mỗi ngày (dữ liệu mẫu cho biểu đồ burndown)",
+  "total": 40,
+  "remaining": [40, 37, 35, 33, 28, 26, 22, 21, 17, 14]
+}

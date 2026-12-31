@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lịch trình – Techfest Ticket</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <script type="module" src="components/site-header.js"></script>
+  <script type="module" src="components/site-footer.js"></script>
+</head>
+<body>
+  <site-header active="lich-trinh.html"></site-header>
+  <main>
+    <section class="pg-hd"><div class="wrap">
+      <p class="crumb"><a href="index.html">Sự kiện</a> / <b>Lịch trình</b></p>
+      <h1>Lịch trình sự kiện</h1><p>Dữ liệu đọc từ data/sessions.json. Bấm ★ để thêm vào lịch của bạn.</p>
+    </div></section>
+    <section class="sec" style="padding-top:28px">
+      <div class="wrap side r">
+        <div>
+          <div class="tabs" role="tablist" id="days"></div>
+          <div class="chips" id="tracks" style="margin-bottom:16px"></div>
+          <div id="list"></div>
+        </div>
+        <aside class="box" style="position:sticky;top:96px">
+          <h3>Lịch của tôi</h3>
+          <p style="font-size:14px;color:var(--mut);margin-bottom:10px">Lưu bằng localStorage</p>
+          <div id="warn"></div>
+          <div class="tl" id="mine"></div>
+          <button class="btn o" id="ics" style="display:block;width:100%">Tải lịch (.ics)</button>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <site-footer></site-footer>
+  <script type="module" src="js/pages/lich-trinh.js"></script>
+</body>
+</html>

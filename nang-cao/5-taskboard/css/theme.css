@@ -1,0 +1,40 @@
+/* Màu và bố cục ứng dụng của TaskBoard */
+:root{--pri:#2563EB;--pri-t:#1D4ED8;--acc:#F59E0B;--acc-ink:#111;--acc-t:#B45309;--bg:#F4F6FA;--ink:#0F172A;--mut:#64748B;--card:#fff;--line:#E2E8F0;--line2:#CBD5E1;--soft:#EEF2F8;--ring:#DBEAFE;--hd-bg:#fff;--hd-ink:#0F172A;--sb-bg:#0F172A;--sb-ink:#CBD5E1;--r:14px;--br:10px;--lr:10px;--fh:Inter}
+app-topbar,app-sidebar,app-footer{display:block}
+app-topbar{position:sticky;top:0;z-index:10}
+.app-top input{flex:1;max-width:440px;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:9px 14px;font-size:14px}
+.app-top input:focus{outline:none;border-color:var(--pri);box-shadow:0 0 0 4px var(--ring)}
+.app{min-height:calc(100vh - 62px)}
+.app>div{display:flex;flex-direction:column;min-width:0}.app main{flex:1}
+.sb{height:100%}
+kbd{font-family:inherit;font-size:11px;font-weight:700;border:1px solid var(--line2);border-bottom-width:2px;border-radius:5px;padding:0 5px;background:var(--card);color:var(--ink)}
+/* Kanban kéo thả */
+.col{min-height:200px;transition:background .15s}
+.col.over{background:var(--ring)}
+.tk[draggable=true]{cursor:grab}
+.tk.dragging{opacity:.35}
+.tk p a:hover{color:var(--pri-t)}
+.tk .due.late{color:#B91C1C;font-weight:700}
+.ph{pointer-events:none}
+/* Lịch */
+.cal a.ev{display:block}
+.cal .td span{display:inline-block}
+/* Chi tiết công việc */
+.check-row{display:flex;gap:10px;align-items:center;padding:6px 0;font-size:14px}
+.check-row input{width:18px;height:18px;accent-color:var(--pri)}
+.check-row.done span{text-decoration:line-through;color:var(--mut)}
+.comment{display:flex;gap:10px;margin-bottom:12px}
+.comment .box{flex:1;padding:10px 14px;background:var(--soft)}
+/* Phân quyền: vai trò Khách không thấy nút sửa/xóa */
+.role-guest .can-edit{display:none!important}
+.legend b{display:inline-block;width:16px;height:3px;vertical-align:middle;margin-right:4px}
+/* Màn hình hẹp: thanh bên chỉ còn biểu tượng, các khối xếp thành 1 cột */
+@media (max-width:900px){
+  .app{grid-template-columns:76px 1fr}
+  .sb a span,.sb h5,.sb .sb-card{display:none}.sb a{justify-content:center}
+  .app-top{gap:10px;padding:0 12px}.app-top .logo{font-size:0;gap:0}.app-top .logo i{font-size:15px}
+  .app-top form{min-width:0}.app-top input{min-width:0;width:100%}
+  .tb-r .avs,.tb-r>.av{display:none}.tb-r #quick{padding:8px 10px}
+  .content [style*="grid-template-columns"]{grid-template-columns:1fr!important}
+  .kb{grid-template-columns:1fr 1fr}
+}

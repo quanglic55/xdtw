@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sự kiện – Techfest Ticket</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <script type="module" src="components/site-header.js"></script>
+  <script type="module" src="components/site-footer.js"></script>
+</head>
+<body>
+  <site-header active="index.html"></site-header>
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <span class="pill" id="when">Sự kiện mẫu</span>
+          <h1 id="name">Techfest Sinh viên<br>2027</h1>
+          <p>2 ngày · <span id="n-sessions">…</span> phiên chia sẻ · 40 gian trưng bày sản phẩm.</p>
+          <div class="cd" id="countdown" aria-live="off" style="margin-bottom:22px">
+            <div><b data-u="d">00</b><small>Ngày</small></div><div><b data-u="h">00</b><small>Giờ</small></div>
+            <div><b data-u="m">00</b><small>Phút</small></div><div><b data-u="s">00</b><small>Giây</small></div>
+          </div>
+          <a class="btn acc" href="chon-ghe.html">Chọn ghế ngay</a>
+          <a class="btn lt" href="lich-trinh.html">Xem lịch trình</a>
+        </div>
+        <div class="art" style="background:linear-gradient(135deg,#F472B6,#4C1D95)"><b id="left">Đang đếm ghế…</b></div>
+      </div>
+    </section>
+    <section class="sec"><div class="wrap"><h2>Diễn giả</h2><div class="g4" id="speakers" style="margin-top:14px"></div></div></section>
+    <section class="sec"><div class="wrap"><h2>Hạng vé</h2><div class="g3" id="tiers" style="margin-top:14px"></div></div></section>
+  </main>
+  <site-footer></site-footer>
+  <script type="module" src="js/pages/index.js"></script>
+</body>
+</html>

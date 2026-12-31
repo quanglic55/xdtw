@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thành viên – TaskBoard</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <script type="module" src="components/app-topbar.js"></script>
+  <script type="module" src="components/app-sidebar.js"></script>
+  <script type="module" src="components/app-footer.js"></script>
+</head>
+<body>
+  <app-topbar></app-topbar>
+  <div class="app">
+    <app-sidebar active="thanh-vien.html"></app-sidebar>
+    <div>
+      <main class="content">
+        <div class="row" style="align-items:center;flex-wrap:wrap;gap:10px">
+          <div><h1>Thành viên</h1><p class="sub" style="margin:0">Phân quyền hiển thị theo vai trò</p></div>
+          <label style="font-size:14px;display:flex;gap:8px;align-items:center">Xem với tư cách
+            <select id="as" style="padding:7px 10px;border-radius:10px;border:1.5px solid var(--line2)"></select></label>
+        </div>
+        <form class="box can-edit" id="invite" novalidate style="display:flex;gap:10px;align-items:end;margin:14px 0;flex-wrap:wrap">
+          <div class="f" style="flex:1;min-width:260px"><label for="emails">Mời thành viên qua email (cách nhau dấu phẩy)</label>
+            <input id="emails" placeholder="a@vidu.com, b@vidu.com"><p class="m"></p></div>
+          <div class="f"><label for="role">Vai trò</label><select id="role"><option>Thành viên</option><option>Khách</option><option>Quản trị</option></select></div>
+          <button class="btn">Gửi lời mời</button>
+        </form>
+        <div class="box" style="padding:0;overflow:auto"><table id="table"></table></div>
+        <div id="invites" style="margin-top:14px"></div>
+      </main>
+      <app-footer></app-footer>
+    </div>
+  </div>
+  <script type="module" src="js/pages/thanh-vien.js"></script>
+</body>
+</html>

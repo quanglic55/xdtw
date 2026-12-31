@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thực đơn – LIC Canteen</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <script type="module" src="components/site-header.js"></script>
+  <script type="module" src="components/site-footer.js"></script>
+</head>
+<body>
+  <site-header active="index.html"></site-header>
+  <main>
+    <section class="sec" style="padding-top:26px">
+      <div class="wrap">
+        <div class="box" style="background:var(--hero);color:#fff;border:0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+          <div><h1 style="font-size:26px">Trưa nay ăn gì?</h1><p>Đặt trước 10:30, nhận món lúc 11:30 tại lớp.</p></div>
+          <span class="bd y" style="font-size:14px">Mã LIC10 · giảm 10%</span>
+        </div>
+        <div class="cat-bar"><div class="chips" id="cats" aria-label="Nhóm món"></div></div>
+        <div class="g3" id="menu" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+  <site-footer></site-footer>
+  <script type="module" src="js/pages/index.js"></script>
+</body>
+</html>

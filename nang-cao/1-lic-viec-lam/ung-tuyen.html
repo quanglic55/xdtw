@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ứng tuyển – LIC Việc làm</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <script type="module" src="components/site-header.js"></script>
+  <script type="module" src="components/site-footer.js"></script>
+</head>
+<body>
+  <site-header active="ung-tuyen.html"></site-header>
+  <main>
+    <section class="pg-hd"><div class="wrap">
+      <p class="crumb"><a href="viec-lam.html">Việc làm</a> / <b>Ứng tuyển</b></p>
+      <h1 id="title">Ứng tuyển</h1>
+      <p>Hồ sơ được lưu nháp tự động trên trình duyệt, không gửi đi thật.</p>
+    </div></section>
+
+    <section class="sec" style="padding-top:28px">
+      <div class="wrap side r">
+        <form class="box" id="apply" novalidate>
+          <div class="prog-steps" id="steps"></div>
+
+          <!-- Bước 1 -->
+          <fieldset data-step="1" style="border:0">
+            <div class="fg">
+              <div class="f"><label for="name">Họ và tên</label><input id="name" name="name" autocomplete="name"><p class="m"></p></div>
+              <div class="f"><label for="cls">Lớp</label><input id="cls" name="cls" placeholder="VD: CNTT K27A"><p class="m"></p></div>
+              <div class="f"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"><p class="m"></p></div>
+              <div class="f"><label for="phone">Số điện thoại</label><input id="phone" name="phone" inputmode="numeric"><p class="m"></p></div>
+            </div>
+          </fieldset>
+
+          <!-- Bước 2 -->
+          <fieldset data-step="2" style="border:0" hidden>
+            <div class="f">
+              <label>CV (PDF, tối đa 2 MB)</label>
+              <div class="drop" id="drop">Kéo thả file vào đây hoặc <label for="cv">chọn file</label>
+                <input id="cv" type="file" accept="application/pdf" class="sr"></div>
+              <div id="file-box"></div>
+              <p class="m" id="cv-msg"></p>
+            </div>
+            <div class="f" style="margin-top:16px"><label for="letter">Thư giới thiệu (ít nhất 50 ký tự)</label>
+              <textarea id="letter" name="letter" placeholder="Em chào anh/chị…"></textarea><p class="m"></p></div>
+            <div class="f" style="margin-top:14px"><label for="link">Link portfolio / GitHub (không bắt buộc)</label>
+              <input id="link" name="link" type="url" placeholder="https://github.com/…"><p class="m"></p></div>
+          </fieldset>
+
+          <!-- Bước 3 -->
+          <fieldset data-step="3" style="border:0" hidden>
+            <h3>Kiểm tra lại hồ sơ</h3>
+            <div class="sum" id="review"></div>
+            <label class="check"><input type="checkbox" id="agree"> Thông tin trên là đúng sự thật</label>
+            <p class="m" id="agree-msg" style="color:#C9373C;font-size:12px;font-weight:700"></p>
+          </fieldset>
+
+          <div style="display:flex;justify-content:space-between;margin-top:18px">
+            <button type="button" class="btn o" id="back">‹ Quay lại</button>
+            <button class="btn" id="next">Tiếp tục ›</button>
+          </div>
+        </form>
+
+        <aside class="box" id="job-box"></aside>
+      </div>
+    </section>
+  </main>
+  <site-footer></site-footer>
+  <script type="module" src="js/pages/ung-tuyen.js"></script>
+</body>
+</html>

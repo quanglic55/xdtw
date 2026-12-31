@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lớp học – LIC Admin</title>
+  <link rel="icon" href="data:,">
+  <script src="js/theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <script type="module" src="components/app-topbar.js"></script>
+  <script type="module" src="components/app-sidebar.js"></script>
+  <script type="module" src="components/app-footer.js"></script>
+</head>
+<body>
+  <app-topbar></app-topbar>
+  <div class="app">
+    <app-sidebar active="lop-hoc.html"></app-sidebar>
+    <div>
+      <main class="content">
+        <div class="row" style="align-items:center">
+          <div><h1>Lớp học</h1><p class="sub" style="margin:0" id="sub"></p></div>
+          <button class="btn" id="add">+ Thêm lớp</button>
+        </div>
+        <div class="g3" id="grid" style="margin-top:16px"></div>
+
+        <dialog id="dlg" aria-labelledby="dlg-title">
+          <form method="dialog" id="class-form" novalidate>
+            <h3><span id="dlg-title">Thêm lớp học</span><button type="button" id="dlg-x" aria-label="Đóng">✕</button></h3>
+            <div class="fg">
+              <div class="f"><label for="c-name">Tên lớp</label><input id="c-name" name="name"><p class="m"></p></div>
+              <div class="f"><label for="c-major">Ngành</label>
+                <select id="c-major" name="major"><option>Công nghệ thông tin</option><option>Thiết kế web</option><option>Mạng máy tính</option><option>Đồ họa</option></select></div>
+              <div class="f"><label for="c-teacher">Giáo viên chủ nhiệm</label><input id="c-teacher" name="teacher"><p class="m"></p></div>
+              <div class="f"><label for="c-size">Sĩ số hiện tại</label><input id="c-size" name="size" type="number" min="1"><p class="m"></p></div>
+              <div class="f full"><label for="c-note">Ghi chú</label><textarea id="c-note" name="note" style="min-height:70px"></textarea></div>
+            </div>
+            <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:16px">
+              <button type="button" class="btn o" id="cancel">Hủy</button>
+              <button class="btn" value="save">Lưu lớp</button>
+            </div>
+          </form>
+        </dialog>
+      </main>
+      <app-footer></app-footer>
+    </div>
+  </div>
+  <script type="module" src="js/pages/lop-hoc.js"></script>
+</body>
+</html>

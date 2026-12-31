@@ -1,0 +1,21 @@
+[
+  { "id": 1, "name": "Cơm gà xối mỡ", "category": "Món chính", "price": 35000, "hot": true, "desc": "Gà chiên giòn, cơm rang lá chanh, dưa góp.", "colors": ["#F59E0B", "#B45309"], "sizes": true,
+    "toppings": [{ "name": "Thêm trứng ốp", "price": 6000 }, { "name": "Thêm cơm", "price": 5000 }] },
+  { "id": 2, "name": "Bún bò Huế", "category": "Bún, phở", "price": 40000, "hot": true, "desc": "Nước dùng hầm xương 8 tiếng, chả cua, giò heo.", "colors": ["#EF4444", "#7F1D1D"], "sizes": true,
+    "toppings": [{ "name": "Thêm chả cua", "price": 8000 }, { "name": "Thêm giò heo", "price": 10000 }, { "name": "Thêm rau sống", "price": 0 }] },
+  { "id": 3, "name": "Mì xào hải sản", "category": "Món chính", "price": 38000, "hot": false, "desc": "Mì xào mực, tôm, rau cải.", "colors": ["#FB923C", "#9A3412"], "sizes": true,
+    "toppings": [{ "name": "Thêm tôm", "price": 10000 }] },
+  { "id": 4, "name": "Phở bò tái", "category": "Bún, phở", "price": 40000, "hot": false, "desc": "Bánh phở mềm, thịt bò tái, nước dùng trong.", "colors": ["#FDBA74", "#C2410C"], "sizes": true,
+    "toppings": [{ "name": "Thêm thịt bò", "price": 12000 }, { "name": "Thêm quẩy", "price": 5000 }] },
+  { "id": 5, "name": "Bánh mì pate", "category": "Ăn vặt", "price": 20000, "hot": false, "desc": "Pate gan, chả lụa, dưa chuột.", "colors": ["#FCD34D", "#B45309"], "sizes": false,
+    "toppings": [{ "name": "Thêm trứng", "price": 5000 }] },
+  { "id": 6, "name": "Khoai tây chiên", "category": "Ăn vặt", "price": 18000, "hot": false, "desc": "Khoai chiên giòn, sốt tương ớt.", "colors": ["#FDE68A", "#CA8A04"], "sizes": true, "toppings": [] },
+  { "id": 7, "name": "Trà sữa trân châu", "category": "Đồ uống", "price": 25000, "hot": true, "desc": "Trà đen, sữa tươi, trân châu đường đen.", "colors": ["#D6B38A", "#7C5532"], "sizes": true,
+    "toppings": [{ "name": "Thêm trân châu", "price": 5000 }, { "name": "Thêm thạch", "price": 5000 }] },
+  { "id": 8, "name": "Nước cam ép", "category": "Đồ uống", "price": 22000, "hot": false, "desc": "Cam tươi ép trong ngày.", "colors": ["#FDBA74", "#EA580C"], "sizes": true, "toppings": [] },
+  { "id": 9, "name": "Trà chanh", "category": "Đồ uống", "price": 12000, "hot": false, "desc": "Trà xanh, chanh tươi, đá.", "colors": ["#BEF264", "#4D7C0F"], "sizes": true, "toppings": [] },
+  { "id": 10, "name": "Combo trưa tiết kiệm", "category": "Combo", "price": 55000, "hot": false, "desc": "Cơm gà + trà chanh + tráng miệng.", "colors": ["#F87171", "#991B1B"], "sizes": false, "toppings": [] },
+  { "id": 11, "name": "Combo bạn thân", "category": "Combo", "price": 95000, "hot": false, "desc": "2 bún bò + 2 trà sữa.", "colors": ["#FB7185", "#9F1239"], "sizes": false, "toppings": [] },
+  { "id": 12, "name": "Xôi xéo", "category": "Ăn vặt", "price": 15000, "hot": false, "desc": "Xôi vàng, đậu xanh, hành phi.", "colors": ["#FEF08A", "#A16207"], "sizes": false,
+    "toppings": [{ "name": "Thêm chả", "price": 7000 }] }
+]

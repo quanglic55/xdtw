@@ -1,0 +1,32 @@
+/* Màu và chi tiết riêng của LIC Canteen */
+:root{--pri:#DC2626;--pri-t:#B91C1C;--acc:#FACC15;--acc-ink:#422006;--acc-t:#B91C1C;--bg:#FFF9F5;--ink:#1F1611;--mut:#6B5E57;--card:#fff;--line:#F1E4DA;--line2:#E3CFC2;--soft:#FFF0E8;--ring:#FED7CC;--hd-bg:#fff;--hd-ink:#1F1611;--ft-bg:#2A1410;--ft-ink:#D9BFB3;--hero:linear-gradient(120deg,#7F1D1D,#DC2626);--r:16px;--br:12px;--lr:12px;--fh:Inter}
+site-header,site-footer{display:block}
+site-header{position:sticky;top:0;z-index:10}
+.hd{position:static}
+.cart{cursor:pointer;background:var(--card)}
+.cat-bar{position:sticky;top:74px;z-index:4;background:var(--bg);padding:14px 0}
+.dish .im{height:130px;cursor:pointer}
+.dish .add{width:40px;height:40px;border-radius:12px;background:var(--pri);color:#fff;font-size:22px;font-weight:800}
+.dish h3 a:hover{color:var(--pri-t)}
+/* Ngăn kéo giỏ hàng */
+.ovl{transition:opacity .25s;opacity:0;pointer-events:none}
+.ovl.open{opacity:1;pointer-events:auto}
+.drawer{transform:translateX(100%);transition:transform .3s ease;overflow-y:auto}
+.drawer.open{transform:none}
+.line-item{display:flex;gap:12px;align-items:center}
+.line-item .th{width:56px;height:56px;border-radius:12px;flex-shrink:0}
+.opt{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-top:1px solid var(--line);cursor:pointer}
+.opt:first-child{border-top:0}
+.opt input{accent-color:var(--pri);width:18px;height:18px;margin-right:8px}
+.pay{border:2px solid var(--line);border-radius:var(--r);padding:16px;cursor:pointer;display:block}
+.pay:has(input:checked){border-color:var(--pri)}
+.pay input{accent-color:var(--pri)}
+.ft .nl input{flex:1;background:rgba(255,255,255,.1);border:0;padding:9px 12px;border-radius:8px 0 0 8px;font-size:13px;color:#fff}
+.ft .nl button{background:var(--acc);color:var(--acc-ink);padding:9px 14px;border-radius:0 8px 8px 0;font-size:13px;font-weight:700}
+.big-time{font-size:44px;font-weight:800;color:var(--pri-t);font-variant-numeric:tabular-nums}
+.stars button{font-size:28px;color:#D6CCC4}.stars button.on{color:#E0A100}
+/* Khung chứa ngăn kéo: phủ màn hình, cắt phần trượt ra ngoài để trang không bị cuộn ngang */
+cart-drawer{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:20}
+.ovl.open,.drawer.open{pointer-events:auto}
+.drawer{width:min(390px,100vw);visibility:hidden;transition:transform .3s ease,visibility 0s .3s}
+.drawer.open{visibility:visible;transition:transform .3s ease}

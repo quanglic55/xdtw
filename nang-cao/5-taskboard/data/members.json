@@ -1,0 +1,6 @@
+[
+  { "id": "MQ", "name": "Thành viên M", "email": "thanhvien.m@vidu.com", "role": "Quản trị", "color": "#F59E0B", "lastActive": "Đang trực tuyến" },
+  { "id": "LA", "name": "Thành viên A", "email": "thanhvien.a@vidu.com", "role": "Thành viên", "color": "#2563EB", "lastActive": "5 phút trước" },
+  { "id": "CH", "name": "Thành viên C", "email": "thanhvien.c@vidu.com", "role": "Thành viên", "color": "#DB2777", "lastActive": "1 giờ trước" },
+  { "id": "NT", "name": "Thành viên N", "email": "thanhvien.n@vidu.com", "role": "Khách", "color": "#10B981", "lastActive": "Hôm qua" }
+]

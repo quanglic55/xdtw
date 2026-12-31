@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cài đặt – LIC Admin</title>
+  <link rel="icon" href="data:,">
+  <script src="js/theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <script type="module" src="components/app-topbar.js"></script>
+  <script type="module" src="components/app-sidebar.js"></script>
+  <script type="module" src="components/app-footer.js"></script>
+</head>
+<body>
+  <app-topbar></app-topbar>
+  <div class="app">
+    <app-sidebar active="cai-dat.html"></app-sidebar>
+    <div>
+      <main class="content">
+        <h1>Cài đặt</h1>
+        <p class="sub">Thay đổi được lưu ngay vào localStorage và áp dụng cho mọi trang.</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+          <section class="box" aria-labelledby="h-ui">
+            <h3 id="h-ui">Giao diện</h3>
+            <label class="set"><div><b>Chế độ tối</b><small>Đổi toàn bộ biến màu bằng class .dark</small></div>
+              <input type="checkbox" role="switch" class="switch" id="dark"></label>
+            <label class="set"><div><b>Thu gọn thanh bên</b><small>Chỉ hiện biểu tượng</small></div>
+              <input type="checkbox" role="switch" class="switch" id="compact"></label>
+            <div class="set"><div><b>Màu chủ đạo</b><small>Đổi biến --pri</small></div>
+              <div style="display:flex;gap:6px" id="colors" role="group" aria-label="Màu chủ đạo"></div></div>
+            <div class="set"><div><b><label for="lang">Ngôn ngữ</label></b></div>
+              <select id="lang" style="padding:7px 12px;border-radius:10px;border:1.5px solid var(--line2);background:var(--card);color:var(--ink)"><option>Tiếng Việt</option></select></div>
+          </section>
+          <section class="box" aria-labelledby="h-noti">
+            <h3 id="h-noti">Thông báo</h3>
+            <label class="set"><div><b>Cảnh báo học vụ</b><small>Khi sinh viên vắng quá 20%</small></div>
+              <input type="checkbox" role="switch" class="switch" data-noti="warning"></label>
+            <label class="set"><div><b>Nhập điểm mới</b><small>Gửi email tóm tắt hằng ngày</small></div>
+              <input type="checkbox" role="switch" class="switch" data-noti="grades"></label>
+            <label class="set"><div><b>Tin nhắn hệ thống</b></div>
+              <input type="checkbox" role="switch" class="switch" data-noti="system"></label>
+            <button class="btn o" id="reset" style="margin-top:12px">Khôi phục mặc định</button>
+          </section>
+        </div>
+      </main>
+      <app-footer></app-footer>
+    </div>
+  </div>
+  <script type="module" src="js/pages/cai-dat.js"></script>
+</body>
+</html>

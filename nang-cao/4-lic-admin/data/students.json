@@ -1,0 +1,2242 @@
+[
+ {
+  "id": "SV001",
+  "name": "Lê Thanh Yến",
+  "cls": "CNTT K27B",
+  "gpa": 3.33,
+  "status": "Đang học",
+  "credits": 80,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 8.3
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 7.9
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 8.7
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 8.3
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 93
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 85
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 94
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV002",
+  "name": "Trần Thị Bình",
+  "cls": "CNTT K27A",
+  "gpa": 3.36,
+  "status": "Đang học",
+  "credits": 46,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 9.0
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 8.2
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 8.8
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 6.5
+   }
+  ],
+  "attendance": [
+   {
+    "module": "Xây dựng trang web",
+    "pct": 96
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 88
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "pct": 74
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV003",
+  "name": "Trần Hữu An",
+  "cls": "MMT K27",
+  "gpa": 3.21,
+  "status": "Đang học",
+  "credits": 61,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 9.1
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 7.8
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 7.5
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 7.3
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 97
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 86
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 89
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV004",
+  "name": "Hoàng Hữu Bình",
+  "cls": "TKW K27",
+  "gpa": 3.15,
+  "status": "Đang học",
+  "credits": 71,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 6.8
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 8.3
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 8.5
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 8.1
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 99
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 90
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 96
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV005",
+  "name": "Bùi Văn Bình",
+  "cls": "MMT K27",
+  "gpa": null,
+  "status": "Bảo lưu",
+  "credits": 62,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 6.5
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 7.3
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 6.9
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 5.6
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 70
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 74
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 64
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV006",
+  "name": "Trần Thanh Anh",
+  "cls": "ĐH K28",
+  "gpa": 2.87,
+  "status": "Đang học",
+  "credits": 66,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 7.5
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 6.7
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 7.3
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 7.0
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 87
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 91
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 93
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV007",
+  "name": "Vũ Đức Cường",
+  "cls": "TKW K27",
+  "gpa": 2.63,
+  "status": "Đang học",
+  "credits": 79,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 6.4
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 6.7
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 6.3
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 7.3
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 94
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 90
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 87
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV008",
+  "name": "Nguyễn Quang Sơn",
+  "cls": "CNTT K27B",
+  "gpa": 1.54,
+  "status": "Cảnh báo",
+  "credits": 74,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 3.7
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 3.7
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 4.1
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 3.9
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 69
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 64
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 64
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV009",
+  "name": "Đỗ Phương Anh",
+  "cls": "CNTT K27B",
+  "gpa": 2.85,
+  "status": "Đang học",
+  "credits": 46,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 7.6
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 7.3
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 6.4
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 7.3
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 100
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 92
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 89
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV010",
+  "name": "Hoàng Quang Tuấn",
+  "cls": "TKW K28",
+  "gpa": 2.73,
+  "status": "Đang học",
+  "credits": 50,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 7.0
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 5.7
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 6.9
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 8.0
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 98
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 96
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 89
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV011",
+  "name": "Phạm Phương Trang",
+  "cls": "CNTT K27A",
+  "gpa": 2.11,
+  "status": "Cảnh báo",
+  "credits": 41,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 5.4
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 5.2
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 5.3
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 5.1
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 67
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 72
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 69
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV012",
+  "name": "Bùi Minh Dũng",
+  "cls": "TKW K27",
+  "gpa": 3.65,
+  "status": "Đang học",
+  "credits": 40,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 10
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 9.0
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 8.6
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 8.6
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 88
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 88
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 94
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV013",
+  "name": "Đỗ Thị Yến",
+  "cls": "CNTT K27A",
+  "gpa": 3.08,
+  "status": "Đang học",
+  "credits": 50,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 7.7
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 8.1
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 6.8
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 8.9
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 96
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 92
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 96
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV014",
+  "name": "Lê Thị Hà",
+  "cls": "CNTT K27A",
+  "gpa": 3.2,
+  "status": "Đang học",
+  "credits": 73,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 7.9
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 9.1
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 7.2
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 8.1
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 85
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 97
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 96
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV015",
+  "name": "Lê Quang Dũng",
+  "cls": "TKW K27",
+  "gpa": 1.73,
+  "status": "Cảnh báo",
+  "credits": 73,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 4.8
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 4.0
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 4.4
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 3.7
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 78
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 69
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 71
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV016",
+  "name": "Đặng Thu Trang",
+  "cls": "TKW K27",
+  "gpa": 3.17,
+  "status": "Đang học",
+  "credits": 75,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 8.8
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 7.3
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 7.3
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 8.4
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 86
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 85
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 95
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV017",
+  "name": "Trần Phương Anh",
+  "cls": "MMT K27",
+  "gpa": 3.17,
+  "status": "Đang học",
+  "credits": 72,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 8.1
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 8.5
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 7.4
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 7.8
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 93
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 93
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 96
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV018",
+  "name": "Bùi Hữu Dũng",
+  "cls": "CNTT K27A",
+  "gpa": 3.66,
+  "status": "Đang học",
+  "credits": 53,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 10
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 9.9
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 8.2
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 8.2
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 92
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 86
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 88
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV019",
+  "name": "Trần Đức Tuấn",
+  "cls": "TKW K27",
+  "gpa": 3.14,
+  "status": "Đang học",
+  "credits": 65,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 8.3
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 6.8
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 8.7
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 6.9
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 95
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 88
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 96
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV020",
+  "name": "Phạm Ngọc Linh",
+  "cls": "CNTT K27A",
+  "gpa": 3.09,
+  "status": "Đang học",
+  "credits": 45,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 7.5
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 7.8
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 7.3
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 8.9
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 86
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 99
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 88
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV021",
+  "name": "Nguyễn Thu Lan",
+  "cls": "CNTT K27B",
+  "gpa": 2.14,
+  "status": "Cảnh báo",
+  "credits": 67,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 5.2
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 5.5
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 5.4
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 5.4
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 69
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 68
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 76
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV022",
+  "name": "Hoàng Văn Sơn",
+  "cls": "ĐH K28",
+  "gpa": 2.91,
+  "status": "Đang học",
+  "credits": 55,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 6.6
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 6.3
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 8.7
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 7.3
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 99
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 94
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 85
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV023",
+  "name": "Lê Minh An",
+  "cls": "TKW K27",
+  "gpa": 3.69,
+  "status": "Đang học",
+  "credits": 75,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 9.1
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 9.6
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 8.7
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 10.0
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 100
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 85
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 85
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV024",
+  "name": "Đặng Quang Dũng",
+  "cls": "ĐH K28",
+  "gpa": null,
+  "status": "Bảo lưu",
+  "credits": 80,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 7.7
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 6.6
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 6.9
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 7.3
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 79
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 69
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 77
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV025",
+  "name": "Đỗ Thị Hà",
+  "cls": "CNTT K27B",
+  "gpa": 3.46,
+  "status": "Đang học",
+  "credits": 50,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 8.8
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 8.1
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 8.4
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 9.6
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 94
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 96
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 85
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV026",
+  "name": "Nguyễn Ngọc Linh",
+  "cls": "TKW K27",
+  "gpa": null,
+  "status": "Bảo lưu",
+  "credits": 40,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 6.0
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 6.1
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 5.3
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 6.2
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 71
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 72
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 67
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV027",
+  "name": "Trần Thu Mai",
+  "cls": "ĐH K28",
+  "gpa": 3.3,
+  "status": "Đang học",
+  "credits": 71,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 8.9
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 8.7
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 7.0
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 8.8
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 97
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 94
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 97
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV028",
+  "name": "Ngô Thu Anh",
+  "cls": "ĐH K28",
+  "gpa": 2.14,
+  "status": "Cảnh báo",
+  "credits": 54,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 4.9
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 5.9
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 5.5
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 5.1
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 77
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 64
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 74
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV029",
+  "name": "Nguyễn Thu Yến",
+  "cls": "TKW K27",
+  "gpa": 2.83,
+  "status": "Đang học",
+  "credits": 45,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 7.4
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 7.5
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 7.0
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 5.9
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 97
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 96
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 93
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV030",
+  "name": "Trần Quang Hải",
+  "cls": "ĐH K28",
+  "gpa": 1.89,
+  "status": "Cảnh báo",
+  "credits": 52,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 4.9
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 4.4
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 5.4
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 3.5
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 78
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 68
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 64
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV031",
+  "name": "Lê Ngọc Lan",
+  "cls": "MMT K27",
+  "gpa": 3.38,
+  "status": "Đang học",
+  "credits": 69,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 8.6
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 9.7
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 7.6
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 7.9
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 92
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 96
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 89
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV032",
+  "name": "Đặng Đức Hải",
+  "cls": "CNTT K27B",
+  "gpa": 1.91,
+  "status": "Thôi học",
+  "credits": 73,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 5.9
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 4.6
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 4.2
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 4.0
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 79
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 67
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 73
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV033",
+  "name": "Đỗ Thu Vy",
+  "cls": "CNTT K27B",
+  "gpa": 2.08,
+  "status": "Cảnh báo",
+  "credits": 66,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 6.4
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 5.4
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 4.3
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 4.3
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 71
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 71
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 68
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV034",
+  "name": "Đỗ Thị Linh",
+  "cls": "TKW K28",
+  "gpa": 3.57,
+  "status": "Đang học",
+  "credits": 67,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 9.3
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 9.7
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 8.2
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 8.4
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 91
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 100
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 94
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV035",
+  "name": "Nguyễn Minh Bình",
+  "cls": "MMT K27",
+  "gpa": 3.48,
+  "status": "Đang học",
+  "credits": 75,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 8.4
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 8.1
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 9.2
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 9.2
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 91
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 85
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 97
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV036",
+  "name": "Trần Văn Tuấn",
+  "cls": "ĐH K28",
+  "gpa": 3.38,
+  "status": "Đang học",
+  "credits": 56,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 9.4
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 8.5
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 7.6
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 8.2
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 89
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 89
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 96
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV037",
+  "name": "Phạm Ngọc Ngân",
+  "cls": "CNTT K27B",
+  "gpa": 3.23,
+  "status": "Đang học",
+  "credits": 55,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 8.8
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 7.8
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 7.2
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 8.8
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 100
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 92
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 87
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV038",
+  "name": "Đỗ Phương Châu",
+  "cls": "TKW K27",
+  "gpa": 3.21,
+  "status": "Đang học",
+  "credits": 63,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 8.6
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 7.5
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 8.3
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 7.1
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 89
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 97
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 92
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV039",
+  "name": "Đặng Phương Yến",
+  "cls": "MMT K27",
+  "gpa": 1.76,
+  "status": "Cảnh báo",
+  "credits": 77,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 4.7
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 4.2
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 3.9
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 5.1
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 79
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 66
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 70
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ },
+ {
+  "id": "SV040",
+  "name": "Trần Thanh Trang",
+  "cls": "TKW K27",
+  "gpa": 2.03,
+  "status": "Cảnh báo",
+  "credits": 42,
+  "email": "[Email]",
+  "phone": "[Số điện thoại]",
+  "grades": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "credits": 4,
+    "score": 4.6
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "credits": 3,
+    "score": 5.0
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "credits": 4,
+    "score": 5.6
+   },
+   {
+    "module": "Tiếng Anh chuyên ngành",
+    "credits": 2,
+    "score": 5.1
+   }
+  ],
+  "attendance": [
+   {
+    "module": "MĐCT07 Xây dựng trang web",
+    "pct": 74
+   },
+   {
+    "module": "Cơ sở dữ liệu",
+    "pct": 76
+   },
+   {
+    "module": "Lập trình JavaScript",
+    "pct": 71
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-05",
+    "text": "Nhập học học kỳ I"
+   },
+   {
+    "date": "2026-12-20",
+    "text": "Cập nhật điểm giữa kỳ"
+   }
+  ]
+ }
+]

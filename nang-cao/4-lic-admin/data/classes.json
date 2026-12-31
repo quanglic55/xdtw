@@ -1,0 +1,62 @@
+[
+ {
+  "id": 1,
+  "name": "CNTT K27A",
+  "major": "Công nghệ thông tin",
+  "teacher": "Giảng viên A",
+  "size": 35,
+  "max": 45,
+  "progress": 62,
+  "note": ""
+ },
+ {
+  "id": 2,
+  "name": "CNTT K27B",
+  "major": "Công nghệ thông tin",
+  "teacher": "Giảng viên B",
+  "size": 33,
+  "max": 45,
+  "progress": 60,
+  "note": ""
+ },
+ {
+  "id": 3,
+  "name": "TKW K28",
+  "major": "Thiết kế web",
+  "teacher": "Giảng viên C",
+  "size": 30,
+  "max": 45,
+  "progress": 45,
+  "note": ""
+ },
+ {
+  "id": 4,
+  "name": "MMT K27",
+  "major": "Mạng máy tính",
+  "teacher": "Giảng viên D",
+  "size": 28,
+  "max": 45,
+  "progress": 64,
+  "note": ""
+ },
+ {
+  "id": 5,
+  "name": "TKW K27",
+  "major": "Thiết kế web",
+  "teacher": "Giảng viên E",
+  "size": 31,
+  "max": 45,
+  "progress": 70,
+  "note": ""
+ },
+ {
+  "id": 6,
+  "name": "ĐH K28",
+  "major": "Đồ họa",
+  "teacher": "Giảng viên F",
+  "size": 26,
+  "max": 45,
+  "progress": 40,
+  "note": ""
+ }
+]

@@ -2,6 +2,7 @@
 import { getData } from '../api.js';
 import { esc } from '../utils.js';
 import { setCompanies, companyOf, jobCard, bindSaveButtons } from '../ui.js';
+import { icon } from '../icons.js';
 
 const PER_PAGE = 4;
 const TYPES = ['Thực tập', 'Toàn thời gian', 'Bán thời gian'];
@@ -95,7 +96,7 @@ function renderChips() {
   if (state.luong) chips.push(['luong', `Từ ${state.luong} triệu`]);
   if (state.exp !== 'Tất cả') chips.push(['exp', state.exp]);
   $('#active-chips').innerHTML = chips.map(([key, text]) =>
-    `<span class="chip-x">${esc(text)} <button type="button" data-remove="${esc(key)}" aria-label="Bỏ lọc ${esc(text)}">✕</button></span>`).join('');
+    `<span class="chip-x">${esc(text)} <button type="button" data-remove="${esc(key)}" aria-label="Bỏ lọc ${esc(text)}">${icon('close', { size: 14 })}</button></span>`).join('');
 }
 
 // ----- 4. Sự kiện -----

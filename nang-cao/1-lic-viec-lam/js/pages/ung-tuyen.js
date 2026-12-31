@@ -3,6 +3,7 @@ import { getData } from '../api.js';
 import { store } from '../store.js';
 import { esc, param, isEmail, toast } from '../utils.js';
 import { setCompanies, companyOf, logo } from '../ui.js';
+import { icon } from '../icons.js';
 
 const MAX_SIZE = 2 * 1024 * 1024; // 2 MB
 const STEPS = ['Thông tin', 'CV và thư', 'Xác nhận'];
@@ -95,7 +96,7 @@ function showFile() {
     <div class="file"><i>PDF</i><div style="flex:1"><b>${esc(file.name)}</b>
       <div class="pb" style="margin-top:6px"><i style="width:100%"></i></div></div>
       <span style="font-size:13px;color:var(--mut)">${Math.round(file.size / 1024)} KB</span>
-      <button type="button" id="rm-file" aria-label="Bỏ file">✕</button></div>` : '';
+      <button type="button" id="rm-file" aria-label="Bỏ file">${icon('close', { size: 18 })}</button></div>` : '';
   document.querySelector('#rm-file')?.addEventListener('click', () => {
     file = null; input.value = ''; showFile(); form.dispatchEvent(new Event('input'));
   });
@@ -117,7 +118,7 @@ function showStep() {
     const n = i + 1;
     const cls = n < step ? 'dn' : n === step ? 'on' : '';
     return (i ? `<hr class="${n <= step ? 'dn' : ''}">` : '') +
-      `<div class="${cls}"><i>${n < step ? '✓' : n}</i>${name}</div>`;
+      `<div class="${cls}"><i>${n < step ? icon('check', { size: 16 }) : n}</i>${name}</div>`;
   }).join('');
   $('#back').style.visibility = step === 1 ? 'hidden' : 'visible';
   $('#next').textContent = step === 3 ? 'Gửi hồ sơ' : 'Tiếp tục ›';

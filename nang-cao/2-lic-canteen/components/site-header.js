@@ -1,5 +1,6 @@
 // <site-header active="index.html"> – header dùng chung, có biểu tượng giỏ hàng
 import { count, openCart } from '../js/cart.js';
+import { icon } from '../js/icons.js';
 import './cart-drawer.js';
 
 const LINKS = [
@@ -20,7 +21,7 @@ class SiteHeader extends HTMLElement {
           <nav class="nav" aria-label="Menu chính">${LINKS.map(([href, text]) =>
             `<a href="${href}" class="${href === page ? 'on' : ''}" ${href === page ? 'aria-current="page"' : ''}>${text}</a>`).join('')}</nav>
           <div class="ic">
-            <button class="cart" aria-label="Mở giỏ hàng">🛒<b></b></button>
+            <button class="cart" aria-label="Mở giỏ hàng">${icon('cart')}<b></b></button>
             <span class="av" style="background:#DC2626;width:40px;height:40px" title="Tài khoản mẫu">MA</span>
           </div>
         </div>

@@ -2,6 +2,7 @@
 import { money, esc, param } from '../utils.js';
 import { STATUS } from '../ui.js';
 import { getOrders, saveOrders, liveStatus, STEP_MS } from '../orders.js';
+import { icon } from '../icons.js';
 
 const main = document.querySelector('#track');
 const orders = await getOrders();
@@ -27,7 +28,7 @@ if (!order) {
         </div>
         <div id="done" hidden style="margin-top:16px">
           <h3>Bạn thấy món ăn thế nào?</h3>
-          <div class="stars" id="stars">${[1, 2, 3, 4, 5].map((n) => `<button type="button" data-star="${n}" aria-label="${n} sao">★</button>`).join('')}</div>
+          <div class="stars" id="stars">${[1, 2, 3, 4, 5].map((n) => `<button type="button" data-star="${n}" aria-label="${n} sao">${icon('star', { size: 28, fill: true })}</button>`).join('')}</div>
         </div>
       </div>
       <div class="box"><h3>Món trong đơn</h3>
@@ -46,13 +47,13 @@ if (!order) {
     // Thanh 4 trạng thái
     document.querySelector('#steps').innerHTML = s === -1 ? '<span class="bd r">Đơn đã hủy</span>' : STATUS.map((name, i) =>
       (i ? `<hr class="${i <= s ? 'dn' : ''}">` : '') +
-      `<div class="${i < s || s === 3 ? 'dn' : i === s ? 'on' : ''}"><i>${i < s || s === 3 ? '✓' : i + 1}</i>${name}</div>`).join('');
+      `<div class="${i < s || s === 3 ? 'dn' : i === s ? 'on' : ''}"><i>${i < s || s === 3 ? icon('check', { size: 16 }) : i + 1}</i>${name}</div>`).join('');
 
     // Đồng hồ: thời gian còn lại tới lúc Hoàn tất
     const left = Math.max(0, new Date(order.createdAt).getTime() + 3 * STEP_MS - Date.now());
     const mm = String(Math.floor(left / 60000)).padStart(2, '0');
     const ss = String(Math.floor(left / 1000) % 60).padStart(2, '0');
-    document.querySelector('#clock').textContent = s === 3 ? '✓' : `${mm}:${ss}`;
+    document.querySelector('#clock').innerHTML = s === 3 ? icon('check', { size: 44 }) : `${mm}:${ss}`;
     document.querySelector('#headline').textContent = `Đơn #${order.id} · ${s === 3 ? 'đã hoàn tất' : s === -1 ? 'đã hủy' : STATUS[s].toLowerCase()}`;
     document.querySelector('#where').textContent = s === 3 ? `Đã giao tới ${order.place}` : `Dự kiến tới ${order.place}`;
 

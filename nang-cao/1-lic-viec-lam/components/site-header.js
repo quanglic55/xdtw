@@ -1,5 +1,6 @@
 // <site-header active="viec-lam.html"> – header dùng chung cho mọi trang
 import { store } from '../js/store.js';
+import { icon } from '../js/icons.js';
 
 const LINKS = [
   ['index.html', 'Trang chủ'],
@@ -22,7 +23,7 @@ class SiteHeader extends HTMLElement {
           <a class="logo" href="index.html"><i>VL</i>LIC Việc làm</a>
           <nav class="nav" aria-label="Menu chính">${nav}</nav>
           <div class="ic">
-            <a class="cart" href="da-luu.html" aria-label="Việc đã lưu">♥<b></b></a>
+            <a class="cart" href="da-luu.html" aria-label="Việc đã lưu" style="color:var(--acc-t)">${icon('heart', { fill: true })}<b></b></a>
             <a class="btn" href="index.html#nha-tuyen-dung">Nhà tuyển dụng</a>
           </div>
         </div>

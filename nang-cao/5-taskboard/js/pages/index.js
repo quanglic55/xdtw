@@ -1,6 +1,7 @@
 // Bảng Kanban: 4 cột, kéo thả thẻ giữa các cột, ô giữ chỗ nét đứt, lưu localStorage
 import { esc, param } from '../utils.js';
 import { getTasks, saveTasks, getMembers, STATUSES, LABELS, av, isLate, dueText, me, canEdit, log, statusName } from '../tasks.js';
+import { icon } from '../icons.js';
 
 await getMembers();
 let tasks = await getTasks();
@@ -21,7 +22,7 @@ function card(t) {
       <p><a href="chi-tiet.html?id=${t.id}">${esc(t.title)}</a></p>
       ${pct !== null ? `<div class="pb" style="margin-bottom:8px" title="Checklist ${done}/${t.checklist.length}"><i style="width:${pct}%"></i></div>` : ''}
       <div class="mt">
-        <span class="due ${isLate(t) ? 'late' : ''}">📅 ${t.status === 'done' ? 'Xong' : dueText(t)}${isLate(t) ? ' · Quá hạn' : ''}</span>
+        <span class="due ${isLate(t) ? 'late' : ''}">${icon('calendar', { size: 14 })} ${t.status === 'done' ? 'Xong' : dueText(t)}${isLate(t) ? ' · Quá hạn' : ''}</span>
         <div class="avs">${t.assignees.map((a) => av(a)).join('')}</div>
       </div>
     </article>`;

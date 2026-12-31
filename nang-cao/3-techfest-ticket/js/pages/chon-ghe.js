@@ -1,6 +1,7 @@
 // Chọn ghế: vẽ sơ đồ từ mảng 2 chiều, chọn tối đa 4 ghế, giữ ghế trong sessionStorage
 import { money } from '../utils.js';
 import { loadSeats, tierOf } from '../seats.js';
+import { icon } from '../icons.js';
 
 const MAX = 4;
 const HOLD_MINUTES = 10;
@@ -27,7 +28,7 @@ function render() {
 
   const items = picked.map((code) => ({ code, tier: tierOf(event, code[0]) }));
   $('#picked').innerHTML = items.length
-    ? items.map((s) => `<span class="chip-x">${s.code} <button type="button" data-unpick="${s.code}" aria-label="Bỏ ghế ${s.code}">✕</button></span>`).join('')
+    ? items.map((s) => `<span class="chip-x">${s.code} <button type="button" data-unpick="${s.code}" aria-label="Bỏ ghế ${s.code}">${icon('close', { size: 14 })}</button></span>`).join('')
     : '<p style="color:var(--mut)">Bấm vào ghế trống để chọn.</p>';
 
   const total = items.reduce((sum, s) => sum + s.tier.price, 0);

@@ -3,6 +3,7 @@ import { getData } from '../api.js';
 import { money, esc, param, toast } from '../utils.js';
 import { grad } from '../ui.js';
 import { addItem, openCart } from '../cart.js';
+import { icon } from '../icons.js';
 
 const SIZES = [
   { name: 'Nhỏ', delta: -5000 },
@@ -21,7 +22,7 @@ box.innerHTML = `
   <form id="opts">
     <p class="crumb"><a href="index.html">Thực đơn</a> / ${esc(d.category)} / <b>${esc(d.name)}</b></p>
     <h1 style="font-size:34px">${esc(d.name)}</h1>
-    <p style="color:var(--mut)">${esc(d.desc)} <span class="star">★ 4,7</span></p>
+    <p style="color:var(--mut)">${esc(d.desc)} <span class="star">${icon('star', { size: 16, fill: true })} 4,7</span></p>
 
     ${d.sizes ? `<h4 style="margin:18px 0 8px">Kích cỡ</h4>
       <div class="chips" role="radiogroup" aria-label="Kích cỡ">${SIZES.map((s) => `

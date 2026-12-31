@@ -1,5 +1,6 @@
 // <app-topbar> – thanh trên cùng: tìm kiếm (Ctrl + K), đổi chế độ tối, thông báo
 import { store } from '../js/store.js';
+import { icon } from '../js/icons.js';
 
 class AppTopbar extends HTMLElement {
   connectedCallback() {
@@ -12,7 +13,7 @@ class AppTopbar extends HTMLElement {
         </form>
         <div class="tb-r">
           <button class="icb" id="theme-btn" aria-label="Đổi chế độ sáng/tối"></button>
-          <a class="icb" href="sinh-vien.html?status=C%E1%BA%A3nh%20b%C3%A1o" aria-label="Thông báo cảnh báo học vụ">🔔<b>!</b></a>
+          <a class="icb" href="sinh-vien.html?status=C%E1%BA%A3nh%20b%C3%A1o" aria-label="Thông báo cảnh báo học vụ">${icon('bell')}<b>!</b></a>
           <span class="av" style="background:var(--pri);width:38px;height:38px" title="Tài khoản mẫu">QT</span>
         </div>
       </header>`;
@@ -32,7 +33,7 @@ class AppTopbar extends HTMLElement {
     });
 
     const btn = this.querySelector('#theme-btn');
-    const paint = () => (btn.textContent = document.documentElement.classList.contains('dark') ? '☀' : '☾');
+    const paint = () => (btn.innerHTML = document.documentElement.classList.contains('dark') ? icon('sun') : icon('moon'));
     btn.addEventListener('click', () => {
       const t = store.get('theme', {});
       t.dark = !t.dark;

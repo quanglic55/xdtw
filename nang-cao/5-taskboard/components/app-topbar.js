@@ -2,6 +2,7 @@
 // Phím tắt: N mở hộp thoại, / đưa con trỏ vào ô tìm
 import { getMembers, addTask, av, applyRole, STATUSES, LABELS } from '../js/tasks.js';
 import { toast, param } from '../js/utils.js';
+import { icon } from '../js/icons.js';
 
 class AppTopbar extends HTMLElement {
   async connectedCallback() {
@@ -16,12 +17,12 @@ class AppTopbar extends HTMLElement {
         <div class="tb-r">
           <div class="avs" style="margin-right:6px">${members.slice(0, 3).map((m) => av(m.id)).join('')}</div>
           <button class="btn can-edit" id="quick" style="padding:8px 14px">+ Công việc</button>
-          <span class="icb" title="Thông báo (mẫu)">🔔<b>2</b></span>
+          <span class="icb" title="Thông báo (mẫu)">${icon('bell')}<b>2</b></span>
         </div>
       </header>
       <dialog id="quick-dlg" aria-labelledby="q-title">
         <form method="dialog" id="quick-form" novalidate>
-          <h3><span id="q-title">Tạo công việc</span><button type="button" data-close aria-label="Đóng">✕</button></h3>
+          <h3><span id="q-title">Tạo công việc</span><button type="button" data-close aria-label="Đóng">${icon('close')}</button></h3>
           <div class="fg">
             <div class="f full"><label for="q-name">Tên công việc</label><input id="q-name" name="title"><p class="m"></p></div>
             <div class="f"><label for="q-label">Loại</label><select id="q-label" name="label">${Object.keys(LABELS).map((l) => `<option>${l}</option>`).join('')}</select></div>

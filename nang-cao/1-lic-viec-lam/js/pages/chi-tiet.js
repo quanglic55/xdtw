@@ -2,6 +2,7 @@
 import { getData } from '../api.js';
 import { esc, param, dateVN } from '../utils.js';
 import { setCompanies, companyOf, jobCard, logo, isSaved, toggleSave, bindSaveButtons } from '../ui.js';
+import { icon } from '../icons.js';
 
 const [jobs, companies] = await Promise.all([getData('jobs'), getData('companies')]);
 setCompanies(companies);
@@ -81,7 +82,7 @@ function render() {
 
   // Nút lưu việc đổi ♡ / ♥
   const saveBtn = main.querySelector('#save');
-  const paint = () => (saveBtn.textContent = isSaved(job.id) ? '♥ Đã lưu' : '♡ Lưu việc');
+  const paint = () => (saveBtn.innerHTML = icon('heart', { size: 18, fill: isSaved(job.id) }) + (isSaved(job.id) ? ' Đã lưu' : ' Lưu việc'));
   saveBtn.addEventListener('click', () => { toggleSave(job.id); paint(); });
   paint();
 

@@ -1,6 +1,7 @@
 // Hàm vẽ giao diện và xử lý "lưu việc" dùng ở nhiều trang
 import { store } from './store.js';
 import { esc } from './utils.js';
+import { icon } from './icons.js';
 
 let companies = {};
 export function setCompanies(list) {
@@ -39,7 +40,7 @@ export function jobCard(job) {
       <div style="text-align:right">
         <div class="price">${esc(job.salary)}</div>
         <button class="sav" data-save="${job.id}" aria-pressed="${saved}"
-          aria-label="${saved ? 'Bỏ lưu' : 'Lưu'} việc ${esc(job.title)}">${saved ? '♥' : '♡'}</button>
+          aria-label="${saved ? 'Bỏ lưu' : 'Lưu'} việc ${esc(job.title)}">${icon('heart', { fill: saved })}</button>
       </div>
     </article>`;
 }
@@ -51,7 +52,7 @@ export function bindSaveButtons(container, onChange) {
     if (!btn) return;
     const id = Number(btn.dataset.save);
     const nowSaved = toggleSave(id);
-    btn.textContent = nowSaved ? '♥' : '♡';
+    btn.innerHTML = icon('heart', { fill: nowSaved });
     btn.setAttribute('aria-pressed', nowSaved);
     onChange?.(id, nowSaved);
   });

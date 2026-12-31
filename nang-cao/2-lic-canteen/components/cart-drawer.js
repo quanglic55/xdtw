@@ -2,6 +2,7 @@
 // Mở khi window phát 'cart:open'. Đóng khi bấm nền mờ, nút ✕ hoặc phím Esc.
 import { getCart, updateQty, subtotal, discount, getVoucher } from '../js/cart.js';
 import { money, esc } from '../js/utils.js';
+import { icon } from '../js/icons.js';
 
 class CartDrawer extends HTMLElement {
   connectedCallback() {
@@ -9,7 +10,7 @@ class CartDrawer extends HTMLElement {
       <div class="ovl"></div>
       <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-hidden="true">
         <h3 id="cart-title" style="display:flex;justify-content:space-between">Giỏ của bạn
-          <button class="x" aria-label="Đóng giỏ hàng" style="color:var(--mut)">✕</button></h3>
+          <button class="x" aria-label="Đóng giỏ hàng" style="color:var(--mut)">${icon('close')}</button></h3>
         <div class="items" style="display:flex;flex-direction:column;gap:14px"></div>
         <div class="sum" style="margin-top:auto;border-top:1px solid var(--line);padding-top:14px"></div>
         <a class="btn go" href="thanh-toan.html">Thanh toán</a>

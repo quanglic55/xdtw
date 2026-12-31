@@ -3,6 +3,7 @@ import { store } from '../store.js';
 import { money, esc, toast } from '../utils.js';
 import { getCart, subtotal, discount, CODES, getVoucher, setVoucher, clearCart } from '../cart.js';
 import { getOrders, saveOrders } from '../orders.js';
+import { icon } from '../icons.js';
 
 const SLOTS = ['11:00', '11:30', '12:00', '12:30'];
 const FULL = ['12:30']; // khung giờ đã đủ đơn (giả lập)
@@ -58,7 +59,7 @@ $('#apply').addEventListener('click', () => {
   if (CODES[code]) {
     setVoucher(code);
     msg.style.color = '#059669';
-    msg.textContent = `✓ Đã giảm ${CODES[code] * 100}%`;
+    msg.innerHTML = `${icon('check', { size: 16 })} Đã giảm ${CODES[code] * 100}%`;
   } else {
     setVoucher('');
     msg.style.color = '#C9373C';

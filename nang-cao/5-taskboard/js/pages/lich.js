@@ -1,6 +1,7 @@
 // Lịch tháng: dựng lưới 7 cột bằng Date, hiện hạn công việc trong từng ngày
 import { esc } from '../utils.js';
 import { getTasks, LABEL_COLORS } from '../tasks.js';
+import { icon } from '../icons.js';
 
 const tasks = await getTasks();
 const today = new Date();
@@ -25,7 +26,7 @@ function renderMonth(year, month) {
       ${due.map((t) => {
         const [bg, fg] = LABEL_COLORS[t.label];
         return `<a class="ev" href="chi-tiet.html?id=${t.id}" style="background:${bg};color:${fg}" title="${esc(t.title)}">
-          ${t.status === 'done' ? '✓ ' : ''}${esc(t.title)}</a>`;
+          ${t.status === 'done' ? icon('check', { size: 12 }) + ' ' : ''}${esc(t.title)}</a>`;
       }).join('')}</div>`;
   }
   $('#cal').innerHTML = html;

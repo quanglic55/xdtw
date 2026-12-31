@@ -27,3 +27,5 @@ site-header{position:sticky;top:0;z-index:10}
 /* Ghế VIP đã bán / đang chọn: màu trạng thái phải thắng màu hạng vé */
 .seats .st.so{background:#CBD5E1;border-color:#CBD5E1}
 .seats .st.se{background:var(--pri);border-color:var(--pri)}
+/* Nút ✕ trong chip: chỉ hiện icon, không lấy kiểu nút của .chips */
+.chip-x button{display:inline-flex;padding:2px;border:0;background:none;color:inherit}

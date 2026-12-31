@@ -2,6 +2,9 @@
 import { getData } from '../api.js';
 import { store } from '../store.js';
 import { esc, toast } from '../utils.js';
+import { icon } from '../icons.js';
+
+document.querySelector('#dlg-x').innerHTML = icon('close');
 
 const MAX_SIZE = 45;
 // Lần đầu: lấy từ data/classes.json; sau đó dùng bản trong localStorage

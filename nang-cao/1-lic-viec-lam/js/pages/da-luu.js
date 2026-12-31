@@ -3,6 +3,7 @@ import { getData } from '../api.js';
 import { store } from '../store.js';
 import { esc, param, dateVN } from '../utils.js';
 import { setCompanies, companyOf, logo, toggleSave, getSaved } from '../ui.js';
+import { icon } from '../icons.js';
 
 const [jobs, companies] = await Promise.all([getData('jobs'), getData('companies')]);
 setCompanies(companies);
@@ -24,14 +25,14 @@ function render() {
     panel.innerHTML = saved.length ? `<div class="g3">${saved.map((j) => {
       const c = companyOf(j);
       return `<div class="box">
-        <div style="display:flex;justify-content:space-between">${logo(c)}<span class="sav" aria-hidden="true">♥</span></div>
+        <div style="display:flex;justify-content:space-between">${logo(c)}<span class="sav" aria-hidden="true">${icon('heart', { fill: true })}</span></div>
         <h3 style="margin:10px 0 2px"><a href="chi-tiet.html?id=${j.id}">${esc(j.title)}</a></h3>
         <p style="font-size:13px;color:var(--mut)">${esc(c.name)}</p>
         <div class="price" style="margin:8px 0">${esc(j.salary)}</div>
         <div style="display:flex;gap:8px">
           <a class="btn" style="padding:8px 14px" href="ung-tuyen.html?id=${j.id}">Ứng tuyển</a>
           <button class="btn o" style="padding:6px 12px" data-unsave="${j.id}">Bỏ lưu</button></div></div>`;
-    }).join('')}</div>` : emptyBox('Bạn chưa lưu việc nào', 'Bấm ♡ ở một việc để lưu lại xem sau.');
+    }).join('')}</div>` : emptyBox('Bạn chưa lưu việc nào', `Bấm ${icon('heart', { size: 16 })} ở một việc để lưu lại xem sau.`);
   } else {
     panel.innerHTML = apps.length ? `
       <table style="border:1px solid var(--line);border-radius:12px;overflow:hidden">
